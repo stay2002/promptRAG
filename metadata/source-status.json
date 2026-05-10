@@ -1,0 +1,159 @@
+{
+  "name": "promptRAG source status",
+  "generated_at": "2026-05-10T15:54:11.907Z",
+  "downloaded_count": 7,
+  "unavailable_count": 3,
+  "note": "This file records which original source-format files were downloadable locally. The public repository stores URLs and status only, not mirrored third-party source files.",
+  "sources": [
+    {
+      "slug": "openai-prompting-versioned-prompts",
+      "title": "OpenAI Cookbook: GPT-4.1 Prompting Guide",
+      "vendor": "OpenAI",
+      "source_files": [
+        {
+          "format": "ipynb",
+          "url": "https://cdn.jsdelivr.net/gh/openai/openai-cookbook@main/examples/gpt4-1_prompting_guide.ipynb",
+          "canonical_url": "https://github.com/openai/openai-cookbook/blob/main/examples/gpt4-1_prompting_guide.ipynb",
+          "status": "downloaded",
+          "note": null,
+          "bytes": 70905
+        }
+      ]
+    },
+    {
+      "slug": "openai-prompt-generation-meta-prompt",
+      "title": "OpenAI Cookbook: Prompt Optimization Example",
+      "vendor": "OpenAI",
+      "source_files": [
+        {
+          "format": "ipynb",
+          "url": "https://cdn.jsdelivr.net/gh/openai/openai-cookbook@main/examples/Optimize_Prompts.ipynb",
+          "canonical_url": "https://github.com/openai/openai-cookbook/blob/main/examples/Optimize_Prompts.ipynb",
+          "status": "downloaded",
+          "note": null,
+          "bytes": 41758
+        }
+      ]
+    },
+    {
+      "slug": "anthropic-prompt-templates-variables",
+      "title": "Anthropic: Prompt Templates and Variables",
+      "vendor": "Anthropic",
+      "source_files": [
+        {
+          "format": null,
+          "url": null,
+          "canonical_url": "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/prompt-templates-and-variables",
+          "status": "unavailable",
+          "note": "No stable public single-page Markdown/source file was available from the docs site in this environment; raw HTML is cached under raw/.",
+          "bytes": null
+        }
+      ]
+    },
+    {
+      "slug": "anthropic-clear-direct-xml",
+      "title": "Anthropic: Be Clear and Direct",
+      "vendor": "Anthropic",
+      "source_files": [
+        {
+          "format": null,
+          "url": null,
+          "canonical_url": "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/be-clear-and-direct",
+          "status": "unavailable",
+          "note": "No stable public single-page Markdown/source file was available from the docs site in this environment; raw HTML is cached under raw/.",
+          "bytes": null
+        }
+      ]
+    },
+    {
+      "slug": "google-gemini-prompting-strategies",
+      "title": "Google Gemini: Prompting Strategies",
+      "vendor": "Google",
+      "source_files": [
+        {
+          "format": null,
+          "url": null,
+          "canonical_url": "https://ai.google.dev/gemini-api/docs/prompting-strategies",
+          "status": "unavailable",
+          "note": "Google DevSite page source is not exposed as a stable Markdown file here; raw HTML is cached under raw/.",
+          "bytes": null
+        }
+      ]
+    },
+    {
+      "slug": "microsoft-azure-prompt-engineering-techniques",
+      "title": "Microsoft Azure OpenAI: Prompt Engineering Techniques",
+      "vendor": "Microsoft",
+      "source_files": [
+        {
+          "format": "md",
+          "url": "https://cdn.jsdelivr.net/gh/MicrosoftDocs/azure-ai-docs@main/articles/foundry/openai/concepts/prompt-engineering.md",
+          "canonical_url": "https://github.com/MicrosoftDocs/azure-ai-docs/blob/main/articles/foundry/openai/concepts/prompt-engineering.md",
+          "status": "downloaded",
+          "note": "This Learn source page includes shared content via an include directive.",
+          "bytes": 608
+        }
+      ]
+    },
+    {
+      "slug": "microsoft-prompt-flow-jinja-template",
+      "title": "Microsoft Prompt Flow: Jinja Prompt Tool",
+      "vendor": "Microsoft",
+      "source_files": [
+        {
+          "format": "md",
+          "url": "https://cdn.jsdelivr.net/gh/MicrosoftDocs/azure-ai-docs@main/articles/foundry-classic/how-to/prompt-flow-tools/prompt-tool.md",
+          "canonical_url": "https://github.com/MicrosoftDocs/azure-ai-docs/blob/main/articles/foundry-classic/how-to/prompt-flow-tools/prompt-tool.md",
+          "status": "downloaded",
+          "note": null,
+          "bytes": 4244
+        }
+      ]
+    },
+    {
+      "slug": "langchain-prompt-templates",
+      "title": "LangSmith: Prompt Template Format",
+      "vendor": "LangChain",
+      "source_files": [
+        {
+          "format": "llms-full.txt",
+          "url": "https://docs.langchain.com/llms-full.txt",
+          "canonical_url": "https://docs.langchain.com/langsmith/prompt-template-format",
+          "status": "downloaded",
+          "note": "Mintlify llms-full source aggregate; not a single-page Markdown file.",
+          "bytes": 10622638
+        }
+      ]
+    },
+    {
+      "slug": "llamaindex-prompting-rich-template",
+      "title": "LlamaIndex: Prompting and RichPromptTemplate",
+      "vendor": "LlamaIndex",
+      "source_files": [
+        {
+          "format": "md",
+          "url": "https://cdn.jsdelivr.net/gh/run-llama/llama_index@main/docs/src/content/docs/framework/use_cases/prompting.md",
+          "canonical_url": "https://github.com/run-llama/llama_index/blob/main/docs/src/content/docs/framework/use_cases/prompting.md",
+          "status": "downloaded",
+          "note": null,
+          "bytes": 1783
+        }
+      ]
+    },
+    {
+      "slug": "huggingface-transformers-prompting",
+      "title": "Hugging Face Transformers: Prompt Engineering",
+      "vendor": "Hugging Face",
+      "source_files": [
+        {
+          "format": "md",
+          "url": "https://cdn.jsdelivr.net/gh/huggingface/transformers@main/docs/source/en/tasks/prompting.md",
+          "canonical_url": "https://github.com/huggingface/transformers/blob/main/docs/source/en/tasks/prompting.md",
+          "status": "downloaded",
+          "note": null,
+          "bytes": 14254
+        }
+      ]
+    }
+  ]
+}
